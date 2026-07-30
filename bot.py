@@ -8,9 +8,9 @@ from telegram.ext import ApplicationBuilder, MessageHandler, ContextTypes, filte
 # --- fill these in with your own values ---
 import os
 
-TELEGRAM_BOT_TOKEN = os.getenv("BOT_TOKEN")
-AIPIPE_TOKEN = os.getenv("AIPIPE_TOKEN")
-LOG_URL = os.getenv("LOG_URL", "")
+TELEGRAM_BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
+AIPIPE_TOKEN = os.environ["AIPIPE_TOKEN"]
+LOG_URL = os.environ["LOG_URL"]
 # -------------------------------------------
 
 client = OpenAI(base_url="https://aipipe.org/openai/v1", api_key=AIPIPE_TOKEN)
